@@ -3,7 +3,7 @@ import tkinter as tk
 class Calculator:
     def __init__(self, root):
         self.root = root
-        self.root.title("Calculator")
+        self.root.title("Dipanjan's Calculator")
         self.root.geometry("320x450")
         self.root.resizable(False, False)
         self.root.configure(bg="#1e1e1e")
